@@ -1,10 +1,9 @@
 # Jawon — beta builds
 
-Release APKs for [Jawon](https://github.com/veneficus7/jawon), a local-first
+Release APKs for Jawon, a local-first
 Android music player where the library is a room rather than a list.
 
-**The source is at [veneficus7/jawon](https://github.com/veneficus7/jawon).** This
-repository holds only the signed APKs and `latest.json`, the manifest the app reads
+This repository holds only the signed APKs and `latest.json`, the manifest the app reads
 when it checks for its own updates.
 
 ## Installing
